@@ -1,0 +1,1 @@
+BULC Travel & Guide is a static, multi-page travel website built with pure HTML and CSS, covering six destinations — Pakistan, France, Switzerland, Italy, Germany, and Canada. Each country includes structured guides on culture, visa info, attractions, and travel tips, with a dual navbar, CSS dark mode toggle, and an FAQ page — no JavaScript used.
